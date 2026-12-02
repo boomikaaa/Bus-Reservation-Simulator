@@ -1,45 +1,45 @@
-import java.util.Scanner;
+
 public class FareCalculator {
-			static void calculateFare() {
 
-	        Scanner sc = new Scanner(System.in);
+    static int calculateFare() {
 
-	        System.out.println("\n===== FARE CALCULATION =====");
+        System.out.println("\n===== FARE CALCULATION =====");
+        System.out.println("1. Mangalore to Udupi - Rs. 100");
+        System.out.println("2. Mangalore to Bangalore - Rs. 500");
+        System.out.println("3. Mangalore to Mysore - Rs. 350");
+        System.out.println("4. Mangalore to Kasaragod - Rs. 150");
 
-	        System.out.println("1. Mangalore to Udupi - Rs. 100");
-	        System.out.println("2. Mangalore to Bangalore - Rs. 500");
-	        System.out.println("3. Mangalore to Mysore - Rs. 350");
-	        System.out.println("4. Mangalore to Kasaragod - Rs. 150");
+        System.out.print("Enter your destination choice: ");
 
-	        System.out.print("Enter your destination choice: ");
-	        int choice = sc.nextInt();
+        int choice = BusReservation.sc.nextInt();
 
-	        int fare = 0;
+        int fare = 0;
 
-	        switch (choice) {
+        switch (choice) {
 
-	            case 1:
-	                fare = 100;
-	                break;
+            case 1:
+                fare = 100;
+                break;
 
-	            case 2:
-	                fare = 500;
-	                break;
+            case 2:
+                fare = 500;
+                break;
 
-	            case 3:
-	                fare = 350;
-	                break;
+            case 3:
+                fare = 350;
+                break;
 
-	            case 4:
-	                fare = 150;
-	                break;
+            case 4:
+                fare = 150;
+                break;
 
-	            default:
-	                System.out.println("Invalid destination!");
-	                return;
-	        }
+            default:
+                System.out.println("Invalid destination!");
+                return 0;
+        }
 
-	        System.out.println("Your ticket fare is Rs. " + fare);
-	    }
+        System.out.println("Your ticket fare is Rs. " + fare);
+
+        return fare;
+    }
 }
-

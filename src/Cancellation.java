@@ -27,6 +27,7 @@ public class Cancellation {
 	        BusReservation.seats[index] = "Available";
 	        BusReservation.passengerNames[index] = null;
 	        BusReservation.passengerAges[index] = 0;
+	        BusReservation.passengerFares[index] = 0;
 
 	        System.out.println("Reservation cancelled successfully!");
 	        System.out.println("Seat " + seatNumber + " is now available.");
